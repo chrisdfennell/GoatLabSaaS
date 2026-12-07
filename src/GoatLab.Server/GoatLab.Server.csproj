@@ -17,6 +17,8 @@
     <PackageReference Include="MailKit" Version="4.16.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.6" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.6" />
+    <!-- Pins the version MailKit and SqlClient pull in: 10.0.0 has a high DoS advisory (GHSA-846f-f764-76mx). -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
 
     <!-- ASP.NET Core Identity + EF store -->
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.6" />
@@ -30,7 +32,7 @@
     </PackageReference>
 
     <!-- Serve Blazor WASM client files -->
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.4" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.15" />
     <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="10.0.6" />
     <PackageReference Include="Sentry.AspNetCore" Version="6.3.2" />
     <PackageReference Include="Sentry.Serilog" Version="6.3.2" />
